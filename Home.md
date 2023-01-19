@@ -1,0 +1,5 @@
+<img src="https://user-images.githubusercontent.com/112860052/212072960-59c36e60-92d5-498f-9b71-600bab2b8f3b.png" width="45%"> <img src="https://user-images.githubusercontent.com/112860052/210557834-e13186e4-8e20-480d-9553-48a47c3cfde0.png" width="45%"> 
+
+Sinds een tijdje maak ik ook gebruik van custom properties, dit maakt het voor mij een stuk makkelijker om mijn code te schrijven. Hierdoor hoef ik niet steeds de zelfde stukken code uit te schrijven in plaat daarvan gebruik ik dus een custom propertie die een naam heeft en het daardoor dus ook duidelijker maakt wat het nou precies inhoudt. En als het nodig zou zijn kan ik het ook gelijk in de root aanpassen en wordt het vervolgens overal in het hele document waar deze custom propertie staat aangepast.
+
+Ook gebruik ik media queries zodat de website responsive wordt. Dit kan ik goed gebruiken om bijvoorbeeld aan te geven vanaf welke pixel breedte ik aanpassingen wil maken. Vervolgens kan ik binnen deze media querie precies aangeven hoe ik het wil hebben en hoe het er uit moet zien. Dit is heel handig voor responsive design.
